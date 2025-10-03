@@ -722,7 +722,7 @@ function App() {
 
                 {/* Our Locations */}
                 <div>
-                  <h3 style={{ fontSize: isMobile ? '1.3rem' : '1.5rem', fontWeight: 'bold', marginBottom: '1.5rem', color: '#F58220' }}>Our Locations</h3>
+                  <h3 style={{ fontSize: isMobile ? '1.3rem' : '1.5rem', fontWeight: 'bold', marginBottom: '1.5rem', color: '#F58220' }}>Our Locations</h3> 
                   <div style={{ marginBottom: '2rem' }}>
                     <p style={{ fontWeight: '600', marginBottom: '0.5rem', color: 'white', fontSize: isMobile ? '0.9rem' : '1rem' }}>Head Office:</p>
                     <p style={{ color: 'white', marginBottom: '0.25rem', fontSize: isMobile ? '0.9rem' : '1rem' }}>Box 3231</p>
